@@ -1,0 +1,17 @@
+
+#include <stdio.h>
+int sumEven(int n)
+{
+    if(n == 1)
+        return 2;               
+    else
+        return (2 * n) + sumEven(n - 1);  
+}
+int main()
+{
+    int n;
+    printf("Enter value of n: ");
+    scanf("%d", &n);
+    printf("Sum of first %d even numbers = %d", n, sumEven(n));
+    return 0;
+}
